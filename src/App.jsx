@@ -8,6 +8,7 @@ import TeachingPractice from './TeachingPractice';
 import TravelGallery from './TravelGallery';
 import ProjectVideo from './ProjectVideo';
 import AwardsGallery from './AwardsGallery';
+import ScienceFictionMusic from './ScienceFictionMusic';
 
 const researchNodes = [
   ['AI-Generated Moving Images', 'AIGC · narrative', 'node node-a'],
@@ -176,6 +177,7 @@ export default function Home() {
 
       <section className="projects section-pad" id="practice">
         <header className="section-head"><p className="eyebrow"><span>04</span> Research through practice</p><p className="section-kicker">Selected projects<br />2022—2026</p></header>
+        <nav className="practice-categories" aria-label="Creative work categories"><a href="#vr-fieldwork">Virtual reality</a><a href="#picture-book">Picture book</a><a href="#exhibitions">Exhibitions</a><a href="#sci-fi-music">Science-fiction music</a></nav>
         <div className="project-list">
           {projects.map((project,index) => <article className={`project project-${index+1}`} key={project.title}>
             <div className="project-image">
@@ -189,6 +191,7 @@ export default function Home() {
         </div>
         <VrPractice />
         <PictureBook />
+        <ScienceFictionMusic />
         <div className="image-ribbon" id="visual-design" aria-label="Additional creative work">
           <figure><img src="/portfolio/p08-img03.jpg" alt="AI-generated Chinese silk ink painting" /><figcaption>Fine-tuned image model · 2025</figcaption></figure>
           <figure><img src="/portfolio/p10-img06.jpg" alt="Student AI artwork combining Van Gogh and virtual reality" /><figcaption>AI Creator training camp · 2025</figcaption></figure>
