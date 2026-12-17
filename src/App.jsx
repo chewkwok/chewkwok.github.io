@@ -50,6 +50,7 @@ const projects = [
 ];
 
 const publications = [
+  { year:'2026', kind:'Journal article · CSSCI · First author', title:'Inorganic Life: The Organicist Aesthetics of AI Imagery', meta:'Jinqiu Guo and Yining Zhang · Journal of Beijing Film Academy, 11, 13–22', tags:['AI imagery','Organicist aesthetics','Animacy'], pdf:'/papers/inorganic-life.pdf', englishPdf:'/papers/inorganic-life-english.pdf' },
   { year:'2026', kind:'Journal article', title:'From the Anthropocene to AIGW: The Narrative Autonomy of Generative Imagery', meta:'Film Review, 1, 47–58', tags:['Generative images','Narrative autonomy','AIGW'], pdf:'/papers/anthropocene-to-aigw.pdf', englishPdf:'/papers/anthropocene-to-aigw-english.pdf' },
   { year:'2025', kind:'Journal article · Co-authored', title:'On the “Plasmaticness” of Animation in the Context of AIGC', meta:'Film Art, 3', tags:['Animation','AIGC','Plasmaticness'], pdf:'/papers/aigc-animation-plasmaticness.pdf', englishPdf:'/papers/aigc-animation-plasmaticness-english.pdf' },
   { year:'2025', kind:'Journal article · Co-authored', title:'AIGC Technology and the Digital “Rebirth” of China\'s Fine Traditional Culture', meta:'Movie Review, 23', tags:['Cultural heritage','Digital rebirth','AIGC'], pdf:'/papers/aigc-traditional-culture.pdf', englishPdf:'/papers/aigc-traditional-culture-english.pdf' },
